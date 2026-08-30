@@ -12,12 +12,8 @@
 ![](https://streak-stats.demolab.com/?user=coulby45&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=coulby45&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-## 🐍 My Contributions
-
-![Snake animation](https://raw.githubusercontent.com/coulby45/coulby45/output/github-contribution-grid-snake.svg)
-
 ## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=coulby45&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+![](https://github-profile-trophy.vercel.app/?username=coulby45&theme=shadow_blue&no-frame=false&no-bg=true&margin-w=4)
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
