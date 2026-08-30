@@ -32,7 +32,7 @@ Engineering student in Data Science & AI at CESI Saint-Nazaire (Bac+4, FISE trac
 ## 📊 GitHub stats
 
 ![](https://github-readme-stats.shion.dev/api?username=coulby45&hide_border=true&bg_color=00000000&title_color=ffffff&text_color=b3b3b3&icon_color=ffffff&include_all_commits=false&count_private=false)
-![](https://streak-stats.demolab.com/?user=coulby45&hide_border=true&background=00000000&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&sideLabels=b3b3b3&dates=666666)
+![](https://streak-stats.demolab.com/?user=coulby45&hide_border=true&background=00000000&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffffff&sideLabels=b3b3b3&dates=999999)
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=coulby45&hide_border=true&bg_color=00000000&title_color=ffffff&text_color=b3b3b3&layout=compact)
 
 ## 🐍 Contribution snake
